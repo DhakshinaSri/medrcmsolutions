@@ -68,7 +68,7 @@ export default function ContactUsPage() {
                 className="font-extrabold tracking-tight leading-none"
                 style={{ fontFamily: "'Plus Jakarta Sans', sans-serif", fontSize: "clamp(2.6rem, 5.5vw, 4.5rem)", color: NAVY }}
               >
-                Let's Build Smarter Healthcare Together
+                Let's Improve Your Revenue Cycle Together
               </motion.h1>
             </div>
 
